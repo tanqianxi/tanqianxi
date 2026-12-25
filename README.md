@@ -2,7 +2,7 @@
 
 I share **practical, ready-to-use skills for AI agents** — free and open source. Everything here is made to be picked up and used right away: download it, drop it into your AI assistant, and get work done.
 
-Based in Zhengzhou, China. I care about tools that are genuinely useful, plain language over jargon, and keeping your data on your own device.
+Based in Zhengzhou, China. I care about skills that are genuinely useful and plain language over jargon.
 
 ## 🧰 What I'm sharing
 
@@ -20,9 +20,6 @@ Based in Zhengzhou, China. I care about tools that are genuinely useful, plain l
 - **Resume Bullet Polisher** — achievement-focused bullets using only real numbers
 - **Code Review Checklist** — correctness, security, performance, readability, graded by severity
 
-### [Local Tools](https://github.com/tanqianxi/local-tools)
-Small single-file tools that run entirely in your browser — no uploads, no install. [Try them live](https://tanqianxi.github.io/local-tools/): image privacy cleaner (strip EXIF/location), image compressor (hit a target KB), and a Chinese text counter.
-
 ## 🌱 How I work
 
 - **Useful first** — if it doesn't solve a real, everyday problem, it doesn't ship.
@@ -31,7 +28,7 @@ Small single-file tools that run entirely in your browser — no uploads, no ins
 
 ## 中文
 
-我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查，共 10 个。还有一组浏览器本地运行的小工具，不上传数据。好用、免费、说人话，就是这里的规矩。
+我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查，共 10 个。好用、免费、说人话，就是这里的规矩。
 
 ---
 
