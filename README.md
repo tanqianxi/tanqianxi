@@ -24,7 +24,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 - **Trend Reversal Judgment** — warning, confirmation, pullback: judge turns in stages instead of trusting one average cross
 - **Pullback Zone Planning** — where to wait for the pullback, and how to stage entries inside the zone
 - **Take-Profit Planning** — one target, capped at 1.5 ATR: first opposing level or 1.5 ATR, whichever is nearer
-- **Contract Trading Strategy （合约交易策略）** — the five trading skills merged into one end-to-end pipeline
+- **EMA Contract Trading Strategy （EMA均线合约交易策略）** — EMA trend confirmation, pullback, rejection, take profit in one system
 
 ## 🌱 How I work
 
@@ -34,7 +34,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 
 ## 中文
 
-我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查、趋势线画法、反弹回踩拒绝判定、趋势逆转判定、回踩区间规划、止盈规划、合约交易策略（五合一），共 16 个。好用、免费、说人话，就是这里的规矩。
+我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查、趋势线画法、反弹回踩拒绝判定、趋势逆转判定、回踩区间规划、止盈规划、EMA均线合约交易策略，共 16 个。好用、免费、说人话，就是这里的规矩。
 
 ---
 
