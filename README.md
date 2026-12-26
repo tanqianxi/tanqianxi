@@ -7,7 +7,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 ## 🧰 What I'm sharing
 
 ### [Practical Agent Skills](https://github.com/tanqianxi/practical-agent-skills)
-10 free skills in standard `SKILL.md` format, each with a workflow, output template, guardrails, and bilingual examples:
+11 free skills in standard `SKILL.md` format, each with a workflow, output template, guardrails, and bilingual examples:
 
 - **Meeting Actions** — turn meeting notes into decisions and action items, without inventing owners or dates
 - **Plain-Language Editor** — rewrite jargon into words anyone can understand, losing no facts
@@ -19,6 +19,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 - **Study Flashcards** — turn notes into self-test cards with a review schedule
 - **Resume Bullet Polisher** — achievement-focused bullets using only real numbers
 - **Code Review Checklist** — correctness, security, performance, readability, graded by severity
+- **Trendline Drawing** — draw and grade chart trend lines without fooling yourself: real anchors, honest touches, breaks by closes
 
 ## 🌱 How I work
 
@@ -28,7 +29,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 
 ## 中文
 
-我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查，共 10 个。好用、免费、说人话，就是这里的规矩。
+我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查、趋势线画法，共 11 个。好用、免费、说人话，就是这里的规矩。
 
 ---
 
