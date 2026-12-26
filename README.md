@@ -7,7 +7,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 ## 🧰 What I'm sharing
 
 ### [Practical Agent Skills](https://github.com/tanqianxi/practical-agent-skills)
-14 free skills in standard `SKILL.md` format, each with a workflow, output template, guardrails, and bilingual examples:
+15 free skills in standard `SKILL.md` format, each with a workflow, output template, guardrails, and bilingual examples:
 
 - **Meeting Actions** — turn meeting notes into decisions and action items, without inventing owners or dates
 - **Plain-Language Editor** — rewrite jargon into words anyone can understand, losing no facts
@@ -23,6 +23,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 - **Level Rejection Judgment** — was that bounce or pullback truly refused at the line? Grade approach, candle, and follow-through
 - **Trend Reversal Judgment** — warning, confirmation, pullback: judge turns in stages instead of trusting one average cross
 - **Pullback Zone Planning** — where to wait for the pullback, and how to stage entries inside the zone
+- **Take-Profit Planning** — one target, capped at 1.5 ATR: first opposing level or 1.5 ATR, whichever is nearer
 
 ## 🌱 How I work
 
@@ -32,7 +33,7 @@ Based in Zhengzhou, China. I care about skills that are genuinely useful and pla
 
 ## 中文
 
-我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查、趋势线画法、反弹回踩拒绝判定、趋势逆转判定、回踩区间规划，共 14 个。好用、免费、说人话，就是这里的规矩。
+我是 Martin，在郑州。这里分享**实用的 AI 智能体技能**，全部免费开源、拿来就能用：会议行动项、通俗改写、事实核查、商品质检、提示词调优、邮件回复、表格清洗、学习卡片、简历优化、代码审查、趋势线画法、反弹回踩拒绝判定、趋势逆转判定、回踩区间规划、止盈规划，共 15 个。好用、免费、说人话，就是这里的规矩。
 
 ---
 
